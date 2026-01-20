@@ -1,0 +1,24 @@
+# macOS system files
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# KNIME temporary files
+.metadata/
+*.log
+
+# Excel outputs (generated files)
+*.xlsx
+*.xls
+
+# AI-generated summaries
+*_summary.txt
+*_summary.xlsx
